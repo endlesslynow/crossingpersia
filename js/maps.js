@@ -131,23 +131,24 @@
      label:'5 Dec · day 19 · a night in a cave', where:'A shallow cave just off the road along Mount Parnassus, short of Delphi',
      days:[['Day 19 · 5 Dec','Daulis toward Delphi, climbing along the side of Mount Parnassus. Night fell before he reached Delphi, so he slept in a shallow cave just off the road, the first night of the journey without a roof. The place on the map is a guess; the diary does not say where the cave was.']]},
     {name:'Delphi', greek:'Δελφοί', week:3, lat:38.482289, lng:22.501169, url:P(540726),
-     label:'6–7 Dec · days 20–21 · with Euthydikos', where:'In the house of Euthydikos',
+     label:'6–8 Dec · days 20–22 · with Euthydikos', where:'In the house of Euthydikos',
      days:[['Day 20 · 6 Dec','From the cave to Delphi, arriving at midday. Taken in by Euthydikos with the third letter. Saw the temple of Apollo and the gifts of King Croesus.'],
-           ['Day 21 · 7 Dec','Stayed at Delphi. Consulted Apollo through the Pythia, and sat below the statues of Kleobis and Biton.']]},
+           ['Day 21 · 7 Dec','Stayed at Delphi. Consulted Apollo through the Pythia, and sat below the statues of Kleobis and Biton.'],
+           ['Day 22 · 8 Dec','Stayed at Delphi. Walked up through the sanctuary one last time and saw the sphinx of the Naxians. Washed at the Castalian spring, where two small cakes came up beside his hand, and met Pyrrhias, the goatherd of Erineos, who invited him to walk home with him.']]},
     {name:'Amphissa', greek:'Ἄμφισσα', week:4, lat:38.518403, lng:22.374172, url:P(540630),
-     label:'9 Dec · day 23 · with a Locrian host', where:'In Amphissa, the town of the Ozolian Locrians above the plain of Krisa',
-     days:[['Day 23 · 9 Dec','Delphi to Amphissa, with Pyrrhias of Erineos, down past the olive groves at the edge of the plain of Krisa.']]},
+     label:'9 Dec · day 23 · with an olive grower', where:'In Amphissa, the town of the Ozolian Locrians above the plain of Krisa',
+     days:[['Day 23 · 9 Dec','Delphi to Amphissa, with Pyrrhias of Erineos, down through the olive harvest and along the edge of the plain of Krisa. Slept at the house of the olive grower Pyrrhias always stays with.']]},
     {name:'A farmhouse in the valley', greek:'', week:4, lat:38.6181, lng:22.36649, url:'',
      label:'10 Dec · day 24 · a herdsman\'s house', where:'A herdsman\'s house in the valley between Mount Giona and Mount Parnassus, north of Amphissa',
-     days:[['Day 24 · 10 Dec','Amphissa north up the valley between Mount Giona and Mount Parnassus, with Pyrrhias. Slept in a herdsman\'s house he knows. The place on the map is a guess; the diary does not name it.']]},
+     days:[['Day 24 · 10 Dec','Amphissa north up the valley between Mount Giona and Mount Parnassus, with Pyrrhias. Slept in the house of a herdsman Pyrrhias knew, his yard full of sheep and goats down from the mountains for the winter. The place on the map is a guess; the diary does not name it.']]},
     {name:'Erineos', greek:'Ἐρινεός', week:4, lat:38.694365, lng:22.415737, url:P(540769),
      label:'11–12 Dec · days 25–26 · with Pyrrhias', where:'In the house of Pyrrhias, in Erineos, a small town of Doris',
-     days:[['Day 25 · 11 Dec','Over the high ground into Doris with Pyrrhias, to his home in Erineos.'],
-           ['Day 26 · 12 Dec','Stayed at Erineos with Pyrrhias and his family.']]},
+     days:[['Day 25 · 11 Dec','Over the high ground into Doris with Pyrrhias, in wind and snow, to his home in Erineos at dusk.'],
+           ['Day 26 · 12 Dec','Stayed at Erineos with Pyrrhias and his family. In the evening Pyrrhias\'s father sang a Spartan song about "windy Erineos".']]},
     {name:'Lilaia', greek:'Λίλαια', week:4, lat:38.6319828, lng:22.5012665, url:P(540915),
-     label:'13–14 Dec · days 27–28 · at the springs of the Cephissus', where:'In Lilaia, by the springs of the river Cephissus',
+     label:'13–14 Dec · days 27–28 · with Timasion', where:'With Timasion, a friend of Pyrrhias\'s father, in Lilaia, by the springs of the river Cephissus',
      days:[['Day 27 · 13 Dec','Erineos to Lilaia, alone again, about 12 km east along the foot of Mount Parnassus.'],
-           ['Day 28 · 14 Dec','Stayed at Lilaia. Walked to the springs of the river Cephissus.']]}
+           ['Day 28 · 14 Dec','Stayed at Lilaia. Timasion showed him the springs of the river Cephissus, which roared at midday.']]}
   ];
   // Places passed on the road, with the overnight stop they come after.
   const waypoints = [

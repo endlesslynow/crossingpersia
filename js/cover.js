@@ -89,7 +89,9 @@
     "Hysiai to Plataea", "Plataea", "Plataea to Thebes", "Thebes", "Thebes",
     "Thebes to Haliartos", "Haliartos", "Haliartos to Koroneia", "Koroneia",
     "Koroneia to Lebadeia", "Lebadeia", "Lebadeia to Chaeronea", "Chaeronea to Daulis",
-    "Daulis toward Delphi", "Delphi", "Delphi"];
+    "Daulis toward Delphi", "Delphi", "Delphi",
+    "Delphi", "Delphi to Amphissa", "Amphissa to a herdsman's house in the valley", "Over the high ground to Erineos",
+    "Erineos", "Erineos to Lilaia", "Lilaia"];
   const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
     "August", "September", "October", "November", "December"];
   // Two clocks, the same for every reader wherever they are.

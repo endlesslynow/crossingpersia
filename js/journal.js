@@ -45,6 +45,13 @@
     { pic: "w03-day-19-parnassus.jpg", tint: "#6f747e" },
     { pic: "w03-day-20-apollo-marble-torsos.jpg", tint: "#646b72", crop: [0.03, 0.38, 0.94, 0.21] },
     { pic: "w03-day-21-kleobis-biton.jpg", tint: "#9a8577", crop: [0.64, 0.05, 0.22, 0.32] },
+    { pic: "w04-day-22-naxian-sphinx.jpg", tint: "#787262", crop: [0.37, 0.28, 0.40, 0.30] },
+    { pic: "w04-day-23-olive-groves.jpg", tint: "#89948a" },
+    { pic: "w04-day-24-parnassos-shepherds.jpg", tint: "#888888" },
+    { pic: "w04-day-25-doris-giona.jpg", tint: "#7c8b9d" },
+    { pic: "w04-day-26-wool-lekythos.jpg", tint: "#98856e", crop: [0.22, 0.40, 0.58, 0.27] },
+    { pic: "w04-day-27-lilaia-dodwell.jpg", tint: "#b0b0ae" },
+    { pic: "w04-day-28-lilaia-view.jpg", tint: "#858476" },
   ];
 
   /* Each arrangement fills two square halves. Slot letters match the shapes in journal.css.

@@ -399,5 +399,138 @@ var ARTICLES = {
    "Statues of Kleobis and Biton, Archaeological Museum of Delphi, as recorded on Wikimedia Commons."
   ],
   "notes": "<p><strong>Photo:</strong> The two marble statues known as Kleobis and Biton, about 580 BCE, found at Delphi. Archaeological Museum of Delphi. <em>Photo Credit: Photo by Joyofmuseums, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Kleobis_and_Biton_-_Delphi_Archaeological_Museum_by_Joy_of_Museums.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> At Delphi, people who came to consult the god paid a fee, had a first sacrifice made for them, entered the temple, and sacrificed again before the inner room. Then, accompanied by the male interpreters, they approached the Pythia, the god's priestess. She spoke, and the interpreters shaped her words into the answer, which was probably not in verse as Herodotus often reports it. Oracles in Herodotus are often obscure, and men often understand them too late. Herodotus wrote that Kleobis and Biton, two young men of Argos, pulled their mother's wagon to the festival of Hera, fell asleep in the sanctuary and never woke again, and that the Argives made statues of them and dedicated them at Delphi.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 1.31.2 to 5 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li><li>\"Oracles, Religion, and Politics in Herodotus\", Appendix P in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler, §8 and §9.</li><li>Statues of Kleobis and Biton, Archaeological Museum of Delphi, as recorded on Wikimedia Commons.</li></ul>"
+ },
+ "22": {
+  "title": "Delphi",
+  "heading": "Day 22 · 8 December, 500 BCE",
+  "paragraphs": [
+   "This morning I walked up through the sanctuary of Apollo one last time. Below the temple was a tall column. On top of it was a marble sphinx. The sphinx had a woman's face, a lion's body and two curved wings. Euthydikos told me the people of the island of Naxos set it up about sixty years ago.",
+   "On the way back down I stopped at the Castalian spring, a stone fountain by the road. Priests and visitors wash there before they go up to Apollo. I'd already had my answer from Apollo, but I washed my face and hands anyway. The water was freezing. Then a small round cake came up from the bottom of the water and floated beside my hand, and then another one. I scooped them up and ate them, in case they might be a gift from the gods.",
+   "Next to me a man filled a water skin, and I recognised him. It was Pyrrhias, the goatherd who sold me my goat yesterday. Pyrrhias was from the town of Erineos in Doris, a small region over the mountains to the north. He brought goats down to Delphi to sell to people who came to sacrifice. He said he'd sold them all, so tomorrow he would walk home to Erineos, and he invited me along."
+  ],
+  "pic": "w04-day-22-naxian-sphinx.jpg",
+  "caption": "The marble sphinx that the people of the island of Naxos set up at Delphi about 570 to 560 BCE, on the top of its column. Archaeological Museum of Delphi, photographed in 2020.",
+  "credit": "Photo by Zde, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Sphix_of_the_Naxians,_570-560_BC,_AM_of_Delphi,_201312.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "The Castalian spring had a stone fountain, built between 600 and 590 BCE beside the road that led up to the precinct of Apollo. Its water was used to purify both the priests and the people who entered the sanctuary. Around 560 BCE the people of Naxos dedicated a marble sphinx at Delphi. It stood on a tall column of six drums with an Ionic capital, a little north of the rock called the Sibyl's Rock.",
+  "dated": "",
+  "sources": [
+   "Archaeological Site and Museum of Delphi, official website (Hellenic Ministry of Culture), the pages on the Kastalian spring and on the treasury of the Siphnians, https://delphi.culture.gr/.",
+   "e-delphi, the page on the stele and sphinx of the Naxians, https://www.e-delphi.gr/en-gb/site/monuments/thesteleandthesphinxofthenaxians.aspx.",
+   "The sphinx of the Naxians, Archaeological Museum of Delphi, as recorded on its Wikimedia Commons page."
+  ],
+  "notes": "<p><strong>Photo:</strong> The marble sphinx that the people of the island of Naxos set up at Delphi about 570 to 560 BCE, on the top of its column. Archaeological Museum of Delphi, photographed in 2020. <em>Photo Credit: Photo by Zde, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Sphix_of_the_Naxians,_570-560_BC,_AM_of_Delphi,_201312.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> The Castalian spring had a stone fountain, built between 600 and 590 BCE beside the road that led up to the precinct of Apollo. Its water was used to purify both the priests and the people who entered the sanctuary. Around 560 BCE the people of Naxos dedicated a marble sphinx at Delphi. It stood on a tall column of six drums with an Ionic capital, a little north of the rock called the Sibyl's Rock.</p><h2>Sources</h2><ul><li>Archaeological Site and Museum of Delphi, official website (Hellenic Ministry of Culture), the pages on the Kastalian spring and on the treasury of the Siphnians, https://delphi.culture.gr/.</li><li>e-delphi, the page on the stele and sphinx of the Naxians, https://www.e-delphi.gr/en-gb/site/monuments/thesteleandthesphinxofthenaxians.aspx.</li><li>The sphinx of the Naxians, Archaeological Museum of Delphi, as recorded on its Wikimedia Commons page.</li></ul>"
+ },
+ "23": {
+  "title": "Delphi to Amphissa",
+  "heading": "Day 23 · 9 December, 500 BCE",
+  "paragraphs": [
+   "Pyrrhias and I left Delphi at sunrise and went down the mountain. The whole valley was full of olive trees below Delphi. Families were out in the groves for the olive harvest. The men beat the branches with long sticks, and the women and children picked the olives up off the ground and put them in baskets.",
+   "Once we reached the bottom of the valley, we walked along the edge of the plain of Krisa, a wide, flat plain with the sea at its far end. Then we reached the town of Amphissa. Amphissa was populated by Locrians, a people who carry weapons in the street.",
+   "Pyrrhias said that he always stays with an olive grower here. When we met him, I noticed his hands were stained from olives. It was nice to walk with Pyrrhias today. Not only did I get free lodging, but I had a companion for the first time since Athens."
+  ],
+  "pic": "w04-day-23-olive-groves.jpg",
+  "caption": "Olive groves in the valley below Delphi, photographed in October 2014. The trees, fields and road are modern.",
+  "credit": "Photo by Paul Stephenson, CC BY 2.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Olive_Groves_below_Delphi_(15689453735\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.jpg).",
+  "evidence": "Herodotus wrote that Amphissa, the city of the Ozolian Locrians, was located above the plain of Krisa, and that in 480 BCE most of the Phocians fled there. Thucydides, writing in the late 400s BCE, said the Ozolian Locrians still followed the old way of life, raiding and carrying arms, as the whole of Greece once had. Their land reached the sea, because he wrote that the Athenians took the port of Naupactus from them.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 8.32.2 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.",
+   "Thucydides, <em>History of the Peloponnesian War</em> 1.5.3, 1.6.1 and 1.103.3 (written in the late 400s BCE), translated by Richard Crawley."
+  ],
+  "notes": "<p><strong>Photo:</strong> Olive groves in the valley below Delphi, photographed in October 2014. The trees, fields and road are modern. <em>Photo Credit: Photo by Paul Stephenson, CC BY 2.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Olive_Groves_below_Delphi_(15689453735\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.jpg).</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that Amphissa, the city of the Ozolian Locrians, was located above the plain of Krisa, and that in 480 BCE most of the Phocians fled there. Thucydides, writing in the late 400s BCE, said the Ozolian Locrians still followed the old way of life, raiding and carrying arms, as the whole of Greece once had. Their land reached the sea, because he wrote that the Athenians took the port of Naupactus from them.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 8.32.2 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li><li>Thucydides, <em>History of the Peloponnesian War</em> 1.5.3, 1.6.1 and 1.103.3 (written in the late 400s BCE), translated by Richard Crawley.</li></ul>"
+ },
+ "24": {
+  "title": "Amphissa to a herdsman's house in the valley",
+  "heading": "Day 24 · 10 December, 500 BCE",
+  "paragraphs": [
+   "From Amphissa we walked north up a long valley for about 17 km. Mount Parnassus was on our right and another big mountain was on our left. The higher we climbed, the colder it got.",
+   "On the way Pyrrhias told me that Doris was where the Dorians came from. The Dorians are the people of Sparta. Long ago, he said, the ancestors of the Spartans left Doris and went south to the Peloponnese. I'd never thought about where the Spartans came from.",
+   "At nightfall we reached the house of a herdsman Pyrrhias knew. The herdsman had brought his sheep and goats down from the mountains for the winter, so his yard was full of them. Pyrrhias said tomorrow would be the hardest day."
+  ],
+  "pic": "w04-day-24-parnassos-shepherds.jpg",
+  "caption": "Two shepherds of Mount Parnassus in thick wool cloaks, with their crooks, photographed by Frédéric Boissonnas in 1903. Their clothes are of the 1900s.",
+  "credit": "Photo by Frédéric Boissonnas, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Parnassos_shepherds,_Attica,_1903,_Fr%C3%A9d%C3%A9ric_Boissonnas.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Thucydides wrote that in 426 BCE the Athenian general Demosthenes planned to march \"by way of Ozolian Locris to Kytinium in Doris\", \"keeping Parnassus on his right until he descended to the Phocians\". Herodotus wrote that the Spartans were of Dorian ancestry and the Athenians of Ionian ancestry, and that the people who became the Dorians wandered from place to place before they came from Dryopis to the Peloponnese. He wrote that Doris was called Dryopis in ancient times and was the motherland of the Dorians who lived in the Peloponnese.",
+  "dated": "",
+  "sources": [
+   "Thucydides, <em>History of the Peloponnesian War</em> 3.95.1 (written in the late 400s BCE), translated by Richard Crawley.",
+   "Herodotus, <em>Histories</em> 1.56.2 to 3 and 8.31.1 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> Two shepherds of Mount Parnassus in thick wool cloaks, with their crooks, photographed by Frédéric Boissonnas in 1903. Their clothes are of the 1900s. <em>Photo Credit: Photo by Frédéric Boissonnas, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Parnassos_shepherds,_Attica,_1903,_Fr%C3%A9d%C3%A9ric_Boissonnas.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Thucydides wrote that in 426 BCE the Athenian general Demosthenes planned to march \"by way of Ozolian Locris to Kytinium in Doris\", \"keeping Parnassus on his right until he descended to the Phocians\". Herodotus wrote that the Spartans were of Dorian ancestry and the Athenians of Ionian ancestry, and that the people who became the Dorians wandered from place to place before they came from Dryopis to the Peloponnese. He wrote that Doris was called Dryopis in ancient times and was the motherland of the Dorians who lived in the Peloponnese.</p><h2>Sources</h2><ul><li>Thucydides, <em>History of the Peloponnesian War</em> 3.95.1 (written in the late 400s BCE), translated by Richard Crawley.</li><li>Herodotus, <em>Histories</em> 1.56.2 to 3 and 8.31.1 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
+ },
+ "25": {
+  "title": "Over the high ground to Erineos",
+  "heading": "Day 25 · 11 December, 500 BCE",
+  "paragraphs": [
+   "Pyrrhias said today would be the hardest day and he was right! We left before sunrise and climbed between the mountains. The wind and snow never stopped. Then the donkey stopped on the steepest part and wouldn't move. Pyrrhias had to pull her rope from the front while I pushed her from behind to get her to move.",
+   "From the top we could see down into Doris. I'd expected the Spartans' old home to be a big country, but it was just one narrow valley. It had only three small towns, Erineos, Boion and Kytinion.",
+   "At dusk, we reached Pyrrhias's home in Erineos. His father sat me down by the fire, and his mother brought me hot porridge. I was exhausted and glad to be under a roof."
+  ],
+  "pic": "w04-day-25-doris-giona.jpg",
+  "caption": "Snow on the mountain now called Giona, the big mountain on Arion's left on days 24 and 25, seen from Mount Oiti to the north, photographed in April 2017.",
+  "credit": "Photo by Kanenaszero, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%86%CF%80%CE%BF%CF%88%CE%B7_%CE%93%CE%BA%CE%B9%CF%8E%CE%BD%CE%B1%CF%82_%CE%B1%CF%80%CF%8C_%CE%9F%CE%AF%CF%84%CE%B7.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus described Doris as a strip of land a little less than three and a half miles wide (30 stades in his Greek), lying between Malis and Phocis. Thucydides named its towns as Boeum, Kitinium and Erineum, in events of about 457 BCE. The whole region covered about 100 square kilometres, and its towns have left very few physical traces.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 8.31.1 (written in the later 400s BCE), with the note at 8.31.1c, in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.",
+   "Thucydides, <em>History of the Peloponnesian War</em> 1.107.2 (written in the late 400s BCE), translated by Richard Crawley.",
+   "The entry for Doris, by Rousset, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), pp. 674 to 675."
+  ],
+  "notes": "<p><strong>Photo:</strong> Snow on the mountain now called Giona, the big mountain on Arion's left on days 24 and 25, seen from Mount Oiti to the north, photographed in April 2017. <em>Photo Credit: Photo by Kanenaszero, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%86%CF%80%CE%BF%CF%88%CE%B7_%CE%93%CE%BA%CE%B9%CF%8E%CE%BD%CE%B1%CF%82_%CE%B1%CF%80%CF%8C_%CE%9F%CE%AF%CF%84%CE%B7.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus described Doris as a strip of land a little less than three and a half miles wide (30 stades in his Greek), lying between Malis and Phocis. Thucydides named its towns as Boeum, Kitinium and Erineum, in events of about 457 BCE. The whole region covered about 100 square kilometres, and its towns have left very few physical traces.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 8.31.1 (written in the later 400s BCE), with the note at 8.31.1c, in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li><li>Thucydides, <em>History of the Peloponnesian War</em> 1.107.2 (written in the late 400s BCE), translated by Richard Crawley.</li><li>The entry for Doris, by Rousset, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), pp. 674 to 675.</li></ul>"
+ },
+ "26": {
+  "title": "Erineos",
+  "heading": "Day 26 · 12 December, 500 BCE",
+  "paragraphs": [
+   "Today I rested in Erineos with Pyrrhias's family. It was windy all day. Pyrrhias's mother sat by the door and spun wool, while Pyrrhias and his father fixed the goat pen. Below the house were a few small fields, already ploughed and sown.",
+   "In the evening Pyrrhias's father sang me a few lines of an old Spartan song. In the song the Spartans say that their forefathers \"left windy Erineos\" and came to \"the broad island of Pelops\". Sitting by their fire, I thought about where I came from and where I was now."
+  ],
+  "pic": "w04-day-26-wool-lekythos.jpg",
+  "caption": "A painted Athenian oil flask of about 550 to 530 BCE, by the painter known as the Amasis Painter. Around its body women make cloth. They weigh wool, spin it into yarn, weave at an upright loom and fold the finished cloth. Metropolitan Museum of Art, New York (31.11.10).",
+  "credit": "Photo by the Metropolitan Museum of Art, public domain (CC0), via <a href=\"https://commons.wikimedia.org/wiki/File:Terracotta_lekythos_(oil_flask\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>_MET_gr31.11.10.R.jpg).",
+  "evidence": "Tyrtaeus, a Spartan poet of the 600s BCE, wrote a poem in which the Spartans say that Zeus gave their city to the sons of Herakles, \"in company with whom I left windy Erineus\" and \"came to the broad island of Pelops\". The lines survive because the geographer Strabo quoted them. Tyrtaeus called Erineos a town.",
+  "dated": "",
+  "sources": [
+   "Tyrtaeus, fragment 2, quoted by Strabo, <em>Geography</em> 8.4.10 (written about 20 CE), Loeb translation on LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8D*.html.",
+   "The entry for Doris, by Rousset, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 675."
+  ],
+  "notes": "<p><strong>Photo:</strong> A painted Athenian oil flask of about 550 to 530 BCE, by the painter known as the Amasis Painter. Around its body women make cloth. They weigh wool, spin it into yarn, weave at an upright loom and fold the finished cloth. Metropolitan Museum of Art, New York (31.11.10). <em>Photo Credit: Photo by the Metropolitan Museum of Art, public domain (CC0), via <a href=\"https://commons.wikimedia.org/wiki/File:Terracotta_lekythos_(oil_flask\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>_MET_gr31.11.10.R.jpg).</em></p><p><strong>Based on evidence:</strong> Tyrtaeus, a Spartan poet of the 600s BCE, wrote a poem in which the Spartans say that Zeus gave their city to the sons of Herakles, \"in company with whom I left windy Erineus\" and \"came to the broad island of Pelops\". The lines survive because the geographer Strabo quoted them. Tyrtaeus called Erineos a town.</p><h2>Sources</h2><ul><li>Tyrtaeus, fragment 2, quoted by Strabo, <em>Geography</em> 8.4.10 (written about 20 CE), Loeb translation on LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8D*.html.</li><li>The entry for Doris, by Rousset, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 675.</li></ul>"
+ },
+ "27": {
+  "title": "Erineos to Lilaia",
+  "heading": "Day 27 · 13 December, 500 BCE",
+  "paragraphs": [
+   "This morning I said goodbye to Pyrrhias and his family. Pyrrhias's father told me about a friend of his named Timasion, in the town of Lilaia. From Erineos I walked east for about 12 km along the foot of Mount Parnassus.",
+   "I was alone again after four days with Pyrrhias. Normally I wouldn't have minded, but I felt vulnerable in this strange cold land. Still, I reached Lilaia in the afternoon, safe and sound. Once at Lilaia it didn't take long to find Timasion, who was happy to meet a friend of Pyrrhias."
+  ],
+  "pic": "w04-day-27-lilaia-dodwell.jpg",
+  "caption": "The ruins of Lilaia below its hill, a drawing by Edward Dodwell printed in London in 1834. The walls and tower in the drawing are probably later than Arion's time.",
+  "credit": "Drawing by Edward Dodwell, from Views and Descriptions of Cyclopian, or, Pelasgic Remains, in Greece and Italy (London, 1834), public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Ruins_in_Lilaia_in_Phocis_-_Dodwell_Edward_-_1834.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Homer's Iliad, composed about 700 BCE, named \"Lilaea by the springs of the Cephissus\" among the towns of the Phocians. No Archaic or Classical source calls Lilaia a city. On a hill about 1 km north-west of the later town walls is a wall of polygonal masonry, perhaps of the 500s BCE, which may well be the Archaic town.",
+  "dated": "",
+  "sources": [
+   "Homer, <em>Iliad</em> 2.517 to 526 (composed about 700 BCE), translated by Samuel Butler (1898), on Wikisource.",
+   "Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), pp. 421 to 422."
+  ],
+  "notes": "<p><strong>Photo:</strong> The ruins of Lilaia below its hill, a drawing by Edward Dodwell printed in London in 1834. The walls and tower in the drawing are probably later than Arion's time. <em>Photo Credit: Drawing by Edward Dodwell, from Views and Descriptions of Cyclopian, or, Pelasgic Remains, in Greece and Italy (London, 1834), public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Ruins_in_Lilaia_in_Phocis_-_Dodwell_Edward_-_1834.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Homer's Iliad, composed about 700 BCE, named \"Lilaea by the springs of the Cephissus\" among the towns of the Phocians. No Archaic or Classical source calls Lilaia a city. On a hill about 1 km north-west of the later town walls is a wall of polygonal masonry, perhaps of the 500s BCE, which may well be the Archaic town.</p><h2>Sources</h2><ul><li>Homer, <em>Iliad</em> 2.517 to 526 (composed about 700 BCE), translated by Samuel Butler (1898), on Wikisource.</li><li>Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), pp. 421 to 422.</li></ul>"
+ },
+ "28": {
+  "title": "Lilaia",
+  "heading": "Day 28 · 14 December, 500 BCE",
+  "paragraphs": [
+   "At midday Timasion showed me to the springs of the Cephissus, which were at the foot of Mount Parnassus. Cold, clear water came up out of the ground between the rocks. While we stood there, the water started to roar. Timasion said it roared like that around midday on most days, and that people here say it sounds like a bull.",
+   "Timasion also told me that on certain days the people of Lilaia throw cakes into the spring, and the cakes come up again in the Castalian spring at Delphi, on the other side of the mountain. I told him that when I washed my face there a week ago, two cakes came up out of the water beside my hand. Timasion said the people of Lilaia last threw cakes into the spring about ten days ago."
+  ],
+  "pic": "w04-day-28-lilaia-view.jpg",
+  "caption": "A view over the modern village of Lilaia and the upper valley of the Cephissus, photographed in March 2022. The houses, roads and fields are modern.",
+  "credit": "Photo by Chabe01, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Vue_Lilaia_-_Delphes_(GR44\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>_-_2022-03-23_-_5.jpg).",
+  "evidence": "Strabo wrote that the Cephissus rises at Lilaia and flows into Lake Copais, and that Elateia commands the passes from Thessaly. Pausanias, writing in the 100s CE, said the river usually made a noise at about midday as it welled up, like the bellowing of a bull. He also wrote that on certain days the people of Lilaia threw cakes of the district into the spring of the Cephissus, and that these were said to reappear in the Castalian spring at Delphi. He added that the poet Alkaios, in his prelude to Apollo, called the water of Castalia a gift from the river Cephissus. Coins of Lilaia of about 480 to 421 BCE show a bull's head.",
+  "dated": "",
+  "sources": [
+   "Strabo, <em>Geography</em> 9.3.15 and 9.3.16 (written about 20 CE).",
+   "Pausanias, <em>Description of Greece</em> 10.8.9 to 10 and 10.33.3 to 5 (written about 150 to 180 CE), translated by W. H. S. Jones, on theoi.com.",
+   "Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 422."
+  ],
+  "notes": "<p><strong>Photo:</strong> A view over the modern village of Lilaia and the upper valley of the Cephissus, photographed in March 2022. The houses, roads and fields are modern. <em>Photo Credit: Photo by Chabe01, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Vue_Lilaia_-_Delphes_(GR44\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>_-_2022-03-23_-_5.jpg).</em></p><p><strong>Based on evidence:</strong> Strabo wrote that the Cephissus rises at Lilaia and flows into Lake Copais, and that Elateia commands the passes from Thessaly. Pausanias, writing in the 100s CE, said the river usually made a noise at about midday as it welled up, like the bellowing of a bull. He also wrote that on certain days the people of Lilaia threw cakes of the district into the spring of the Cephissus, and that these were said to reappear in the Castalian spring at Delphi. He added that the poet Alkaios, in his prelude to Apollo, called the water of Castalia a gift from the river Cephissus. Coins of Lilaia of about 480 to 421 BCE show a bull's head.</p><h2>Sources</h2><ul><li>Strabo, <em>Geography</em> 9.3.15 and 9.3.16 (written about 20 CE).</li><li>Pausanias, <em>Description of Greece</em> 10.8.9 to 10 and 10.33.3 to 5 (written about 150 to 180 CE), translated by W. H. S. Jones, on theoi.com.</li><li>Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 422.</li></ul>"
  }
 };
