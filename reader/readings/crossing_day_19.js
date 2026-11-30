@@ -114,7 +114,7 @@ READINGS.push({
     "yak":                      { fa: "یک", mean: "a, one" },
     "jaay":                     { fa: "جای", mean: "place" },
     "jaa":                      { fa: "جا", mean: "place" },
-    "pay-shi roo-yi":           { fa: "پیش روی", mean: "ahead of" },
+    "pay-shi roo-yi":           { fa: "پیش روی", mean: "the front of, in front of" },
     "roo-yi":                   { fa: "روی", mean: "on" },
     "na-may-khaas-tam":         { fa: "نمیخاستم", mean: "I did not want" },
     "khaas-tan":                { fa: "خاستن", mean: "to want (spoken خواستن)" },
