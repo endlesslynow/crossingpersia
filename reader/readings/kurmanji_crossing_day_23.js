@@ -115,6 +115,11 @@ READINGS.push({
       "say": "khwaa-ray",
       "mean": "down"
     },
+    "phrase:hatin xwarê": {
+      "text": "hatin xwarê",
+      "say": "haa-tin khwaa-ray",
+      "mean": "came down"
+    },
     "li": {
       "text": "li",
       "say": "li",
@@ -735,6 +740,11 @@ READINGS.push({
       "say": "ne te-nay",
       "mean": "not only"
     },
+    "phrase:cihê razanê": {
+      "text": "cihê razanê",
+      "say": "ji-hay raa-zaa-nay",
+      "mean": "place to sleep / lodging"
+    },
     "phrase:bi dest xist": {
       "text": "bi dest xist",
       "say": "bi dest khist",
@@ -788,7 +798,7 @@ READINGS.push({
     "phrase:her wiha": {
       "text": "Her wiha",
       "say": "her wi-haa",
-      "mean": "but"
+      "mean": "also / as well"
     },
     "phrase:ji atînayê vir ve": {
       "text": "ji Atînayê vir ve",
@@ -902,12 +912,14 @@ READINGS.push({
           [
             "hatin",
             "hatin",
-            "hatin"
+            "hatin",
+            "phrase:hatin xwarê"
           ],
           [
             "xwarê.",
             "xwarê",
-            "xwarê"
+            "xwarê",
+            "phrase:hatin xwarê"
           ]
         ],
         "mean": "We went down the mountain."
@@ -1668,12 +1680,14 @@ READINGS.push({
             "cihê",
             "cihê",
             "cihê",
+            "phrase:cihê razanê",
             "base:cih"
           ],
           [
             "razanê",
             "razanê",
             "razanê",
+            "phrase:cihê razanê",
             "base:razan"
           ],
           [
