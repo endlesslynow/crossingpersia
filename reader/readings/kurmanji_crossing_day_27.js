@@ -363,7 +363,7 @@ READINGS.push({
     "gelemperî": {
       "text": "gelemperî",
       "say": "ge-lem-pe-ree",
-      "mean": "normally"
+      "mean": "general"
     },
     "ev": {
       "text": "ev",
