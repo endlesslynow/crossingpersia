@@ -151,7 +151,7 @@ button { font: inherit; color: inherit; }
   float: left; margin: .04em .08em 0 0; font: 500 4.4em/.8 'EB Garamond', Georgia, serif; color: var(--ink);
 }
 .paper[lang="fa"] .para { font: 500 25px/2.15 'VazirDigits', 'Vazirmatn', Tahoma, sans-serif; text-align: justify; }
-.paper[lang="kmr"] .para { font: 400 17px/1.85 'Libre Baskerville', Georgia, serif; }
+.paper[lang="kmr"] .para, .paper[lang="de"] .para { font: 400 17px/1.85 'Libre Baskerville', Georgia, serif; }
 .section {
   margin: 1.6em 0 .6em; color: var(--ink);
   font: 700 17px/1.5 'Libre Baskerville', Georgia, serif; letter-spacing: .06em; text-transform: uppercase;
@@ -183,7 +183,7 @@ button { font: inherit; color: inherit; }
   box-shadow: 0 10px 26px rgba(0, 0, 0, .3);
 }
 .slip-word { font: 800 25px/1.6 'VazirDigits', 'Vazirmatn', Tahoma, sans-serif; }
-.slip-word[lang="kmr"] { font: 700 22px/1.4 'EB Garamond', serif; }
+.slip-word[lang="kmr"], .slip-word[lang="de"] { font: 700 22px/1.4 'EB Garamond', serif; }
 .slip-say { font: italic 400 19px/1.3 'EB Garamond', Georgia, serif; color: var(--ink-soft); }
 .slip-en { font: 500 18px/1.4 'EB Garamond', Georgia, serif; }
 .spoken { display: flex; align-items: baseline; gap: 7px; font: italic 17px/1.3 'EB Garamond', serif; color: var(--ink-soft); }
@@ -192,7 +192,7 @@ button { font: inherit; color: inherit; }
 .mean { display: grid; gap: 4px; margin-top: 2px; font: 500 18px/1.35 'EB Garamond', Georgia, serif; }
 .mean .pair { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 7px; }
 .mean .ph { font: 700 23px/1.6 'Vazirmatn', Tahoma, sans-serif; }
-.mean .ph[lang="kmr"] { font: 600 18px/1.4 'EB Garamond', serif; }
+.mean .ph[lang="kmr"], .mean .ph[lang="de"] { font: 600 18px/1.4 'EB Garamond', serif; }
 .mean .ph-say { font: italic 16px/1.3 'EB Garamond', serif; color: var(--ink-soft); }
 .mean .eq { color: var(--ink); }
 
@@ -245,7 +245,7 @@ button { font: inherit; color: inherit; }
   .hero { aspect-ratio: 4 / 3; }
   .head { margin-top: 20px; }
   .langs { gap: 6px 18px; }
-  .paper[lang="en"] .para, .paper[lang="kmr"] .para { font-size: 16px; }
+  .paper[lang="en"] .para, .paper[lang="kmr"] .para, .paper[lang="de"] .para { font-size: 16px; }
   /* on a narrow column, stretching each line to both edges leaves wide gaps between Dari words, so the lines end ragged */
   .paper[lang="fa"] .para { font-size: 21px; line-height: 2.05; text-align: right; }
   /* one plain bar: play, back one second, the progress line, the time, download.

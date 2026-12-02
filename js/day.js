@@ -1,6 +1,7 @@
 /* Crossing Persia, one day's article: day.html?day=1
 
-   The picture in its arched frame, the title, and three buttons: English, دری (Dari) and Kurdî.
+   The picture in its arched frame, the title, and four buttons: English, دری (Dari), Kurdî and Deutsch.
+   German comes from the reader too (eReader/crossing-persia/german/make_reading_de.py).
    English comes from data/articles.js (made by tools/make_articles.py from the Obsidian vault).
    Dari and Kurmanji come from the reader in "The Website/reader": the same reading files,
    with the same slips, copied into reader/ here by tools/make_articles.py. A click on a word shows its sound and meaning; a click on the small
@@ -104,8 +105,8 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitle);
 
   // ---------- the reader's files for this day ----------
-  var readings = { en: article, fa: null, kmr: null };
-  var waiting = 2;
+  var readings = { en: article, fa: null, kmr: null, de: null };
+  var waiting = 3;
   function load(src, done) {
     var s = document.createElement('script');
     s.src = READER + src;
@@ -116,6 +117,7 @@
     if (--waiting) return;
     readings.fa = READINGS.filter(function (r) { return r.id === 'crossing-day-' + pad(DAY); })[0] || null;
     readings.kmr = READINGS.filter(function (r) { return r.id === 'crossing-kmr-day-' + pad(DAY); })[0] || null;
+    readings.de = READINGS.filter(function (r) { return r.id === 'crossing-de-day-' + pad(DAY); })[0] || null;
     [].forEach.call(document.querySelectorAll('.langs button'), function (b) {
       var off = !readings[b.dataset.lang];
       b.disabled = off;
@@ -128,6 +130,7 @@
   }
   load('readings/crossing_day_' + pad(DAY) + '.js', loaded);
   load('readings/kurmanji_crossing_day_' + pad(DAY) + '.js', loaded);
+  load('readings/german_crossing_day_' + pad(DAY) + '.js', loaded);
 
   [].forEach.call(document.querySelectorAll('.langs button'), function (b) {
     b.addEventListener('click', function () {
@@ -165,6 +168,16 @@
       when.dir = 'rtl';
       paper.dir = 'rtl'; paper.lang = 'fa';
       fillReading();
+    } else if (which === 'de') {
+      title.textContent = reading.name;
+      title.dir = 'ltr'; title.lang = 'de';
+      // "Tag 1 · 17. November, 500 v. Chr."
+      var dDate = new Date(Date.UTC(2026, 10, 16 + DAY));
+      var dMonth = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'][dDate.getUTCMonth()];
+      when.textContent = 'Tag ' + DAY + ' · ' + dDate.getUTCDate() + '. ' + dMonth + ', 500 v. Chr.';
+      when.dir = 'ltr';
+      paper.dir = 'ltr'; paper.lang = 'de';
+      fillReading();
     } else {
       title.textContent = reading.name;
       title.dir = 'ltr'; title.lang = 'ku';
@@ -180,7 +193,13 @@
     document.title = 'Crossing Persia: Day ' + DAY;
     title.dataset.text = title.textContent;
     fitTitle();
-    loadSound(which === 'fa' ? reading.audio : null);
+    loadSound(which === 'fa' || which === 'de' ? reading.audio : null);
+    if (typeof setVolume === 'function') setVolume(volume);   // the volume number in this language's digits
+    // the player's words in the story's language
+    $('rewind').querySelector('span').textContent = which === 'fa' ? '۱' : '1';
+    // Dari has the words دانلود صدا; German has only the arrow
+    $('download').querySelector('span').textContent = 'دانلود صدا';
+    $('download').querySelector('span').hidden = which !== 'fa';
   }
 
   function fillEnglish() {
@@ -347,7 +366,7 @@
     soundUrl = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }));
     audio.src = soundUrl;
     $('download').href = soundUrl;
-    $('download').download = 'Crossing Persia - Day ' + DAY + ' - Dari.mp3';
+    $('download').download = 'Crossing Persia - Day ' + DAY + ' - ' + (lang === 'de' ? 'German' : 'Dari') + '.mp3';
     $('player').hidden = false;
     showTime();
   };
@@ -377,9 +396,10 @@
   function setVolume(v) {
     volume = Math.max(1, Math.min(10, v));
     [].forEach.call($('volbars').children, function (e, i) { e.classList.toggle('on', i < volume); });
-    $('volnum').textContent = fa(volume);
+    $('volnum').textContent = lang === 'fa' ? fa(volume) : String(volume);
     $('volume').setAttribute('aria-valuenow', volume);
-    $('volume').title = 'صدا ' + fa(volume) + ' از ۱۰ (۷ همان صدای ضبط‌شده است)';
+    $('volume').title = lang === 'fa' ? 'صدا ' + fa(volume) + ' از ۱۰ (۷ همان صدای ضبط‌شده است)'
+                                      : 'Volume ' + volume + ' of 10 (7 is the recording as it is)';
     if (gain) { gain.gain.value = volume / 7; audio.volume = 1; } else audio.volume = Math.min(1, volume / 7);
     try { localStorage.setItem('chai-reader-volume', String(volume)); } catch (e) { /* not needed */ }
   }
@@ -401,7 +421,7 @@
   function playPause() { mixerOn(); if (audio.paused) audio.play(); else audio.pause(); }
   $('play').addEventListener('click', playPause);
   $('rewind').addEventListener('click', function () { audio.currentTime = Math.max(0, audio.currentTime - 1); showTime(); });
-  function soundOn() { return lang === 'fa' && !$('player').hidden; }
+  function soundOn() { return (lang === 'fa' || lang === 'de') && !$('player').hidden; }
   document.addEventListener('keydown', function (e) {
     if (e.key !== ' ' || !soundOn()) return;
     e.preventDefault();
@@ -409,7 +429,8 @@
   });
   function clock(t) {
     t = Math.floor(isFinite(t) ? t : 0);
-    return fa(Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2));
+    var time = Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2);
+    return lang === 'fa' ? fa(time) : time;
   }
   function showTime() {
     var d = audio.duration;
