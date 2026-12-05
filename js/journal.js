@@ -52,6 +52,13 @@
     { pic: "w04-day-26-wool-lekythos.jpg", tint: "#98856e", crop: [0.22, 0.40, 0.58, 0.27] },
     { pic: "w04-day-27-lilaia-dodwell.jpg", tint: "#b0b0ae" },
     { pic: "w04-day-28-lilaia-view.jpg", tint: "#858476" },
+    { pic: "w05-day-29-kallidromo.jpg", tint: "#707f84" },
+    { pic: "w05-day-30-oeta-snow.jpg", tint: "#7e8a9c" },
+    { pic: "w05-day-31-malian-gulf.jpg", tint: "#648eb1" },
+    { pic: "w05-day-32-herakles-bronze.jpg", tint: "#9ba099", crop: [0.36, 0.28, 0.30, 0.34] },
+    { pic: "w05-day-33-demeter-akragas.jpg", tint: "#806e4d", crop: [0.36, 0.20, 0.40, 0.60] },
+    { pic: "w05-day-34-asopos-ravine.jpg", tint: "#82816b" },
+    { pic: "w05-day-35-hot-springs.jpg", tint: "#737b76" },
   ];
 
   /* Each arrangement fills two square halves. Slot letters match the shapes in journal.css.

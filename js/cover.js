@@ -91,7 +91,9 @@
     "Koroneia to Lebadeia", "Lebadeia", "Lebadeia to Chaeronea", "Chaeronea to Daulis",
     "Daulis toward Delphi", "Delphi", "Delphi",
     "Delphi", "Delphi to Amphissa", "Amphissa to a herdsman's house in the valley", "Over the high ground to Erineos",
-    "Erineos", "Erineos to Lilaia", "Lilaia"];
+    "Erineos", "Erineos to Lilaia", "Lilaia",
+    "Lilaia to Kytinion", "Kytinion to a farmhouse on the high ground", "Down to Trachis", "Trachis and Mount Oeta",
+    "Trachis to Anthela", "Anthela", "Anthela to Alpenos"];
   const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
     "August", "September", "October", "November", "December"];
   // Two clocks, the same for every reader wherever they are.

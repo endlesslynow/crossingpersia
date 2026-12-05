@@ -532,5 +532,128 @@ var ARTICLES = {
    "Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 422."
   ],
   "notes": "<p><strong>Photo:</strong> A view over the modern village of Lilaia and the upper valley of the Cephissus, photographed in March 2022. The houses, roads and fields are modern. <em>Photo Credit: Photo by Chabe01, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Vue_Lilaia_-_Delphes_(GR44\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>_-_2022-03-23_-_5.jpg).</em></p><p><strong>Based on evidence:</strong> Strabo wrote that the Cephissus rises at Lilaia and flows into Lake Copais, and that Elateia commands the passes from Thessaly. Pausanias, writing in the 100s CE, said the river usually made a noise at about midday as it welled up, like the bellowing of a bull. He also wrote that on certain days the people of Lilaia threw cakes of the district into the spring of the Cephissus, and that these were said to reappear in the Castalian spring at Delphi. He added that the poet Alkaios, in his prelude to Apollo, called the water of Castalia a gift from the river Cephissus. Coins of Lilaia of about 480 to 421 BCE show a bull's head.</p><h2>Sources</h2><ul><li>Strabo, <em>Geography</em> 9.3.15 and 9.3.16 (written about 20 CE).</li><li>Pausanias, <em>Description of Greece</em> 10.8.9 to 10 and 10.33.3 to 5 (written about 150 to 180 CE), translated by W. H. S. Jones, on theoi.com.</li><li>Jacques Oulhen, the entry for Lilaia, in Mogens Herman Hansen and Thomas Heine Nielsen, eds., <em>An Inventory of Archaic and Classical Poleis</em> (Oxford University Press, 2004), p. 422.</li></ul>"
+ },
+ "29": {
+  "title": "Lilaia to Kytinion",
+  "heading": "Day 29 · 15 December, 500 BCE",
+  "paragraphs": [
+   "This morning I said goodbye to my host Timasion and left the town of Lilaia. I walked north up the valley for about 15 km to the town of Kytinion, one of the three small towns of the region of Doris. The day was cold and dry, and the walking was easy. On the way I passed a farmer still scattering seed in his field. With the solstice only a few days away, he was awfully late. I thought of Hesiod's warning that a man who ploughs at the solstice will reap sitting down, with a thin crop in his hand. I hoped he'd have better luck.",
+   "In Kytinion a friend of Timasion took me in. At supper he told me that the Phocians and the Thessalians had hated each other for as long as anyone could remember."
+  ],
+  "pic": "w05-day-29-kallidromo.jpg",
+  "caption": "The wooded slopes of Mount Kallidromo, on the high ground between the upper valley of the Cephissus and the Malian Gulf, with snowy peaks behind, photographed in April 2010.",
+  "credit": "Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%9A%CE%91%CE%9B%CE%99%CE%94%CE%A1%CE%9F%CE%9C%CE%9F1.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Thucydides named Kitinium as one of the three towns of Doris, in events of about 457 BCE. Hesiod, a Boeotian poet of about 700 BCE, warned that \"if you plough the good ground at the solstice, you will reap sitting, grasping a thin crop in your hand\". Herodotus wrote that in 480 BCE the Thessalians led the Persian army into Doris \"out of bitter hatred for the Phocians\".",
+  "dated": "",
+  "sources": [
+   "Thucydides, <em>History of the Peloponnesian War</em> 1.107.2 (written in the late 400s BCE), translated by Richard Crawley.",
+   "Hesiod, <em>Works and Days</em> 479 to 482 (composed about 700 BCE), translated by Hugh G. Evelyn-White, on theoi.com, https://www.theoi.com/Text/HesiodWorksDays.html.",
+   "Herodotus, <em>Histories</em> 8.31 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> The wooded slopes of Mount Kallidromo, on the high ground between the upper valley of the Cephissus and the Malian Gulf, with snowy peaks behind, photographed in April 2010. <em>Photo Credit: Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%9A%CE%91%CE%9B%CE%99%CE%94%CE%A1%CE%9F%CE%9C%CE%9F1.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Thucydides named Kitinium as one of the three towns of Doris, in events of about 457 BCE. Hesiod, a Boeotian poet of about 700 BCE, warned that \"if you plough the good ground at the solstice, you will reap sitting, grasping a thin crop in your hand\". Herodotus wrote that in 480 BCE the Thessalians led the Persian army into Doris \"out of bitter hatred for the Phocians\".</p><h2>Sources</h2><ul><li>Thucydides, <em>History of the Peloponnesian War</em> 1.107.2 (written in the late 400s BCE), translated by Richard Crawley.</li><li>Hesiod, <em>Works and Days</em> 479 to 482 (composed about 700 BCE), translated by Hugh G. Evelyn-White, on theoi.com, https://www.theoi.com/Text/HesiodWorksDays.html.</li><li>Herodotus, <em>Histories</em> 8.31 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
+ },
+ "30": {
+  "title": "Kytinion to a farmhouse on the high ground",
+  "heading": "Day 30 · 16 December, 500 BCE",
+  "paragraphs": [
+   "Today was short and miserable. I left the town of Kytinion hoping to cross the mountains north toward the sea, but as I climbed below Mount Oeta the sleet and wind never stopped. My cloak was soaked through in no time, and the donkey hated the sleet and stopped every few steps.",
+   "After only about 10 km I gave up and knocked at a lonely farmhouse. Luckily the farmer took me in out of the storm and asked for news from Athens. Tonight I'm sleeping next to the animals. It smells terrible, but at least it's the warmest spot in the house."
+  ],
+  "pic": "w05-day-30-oeta-snow.jpg",
+  "caption": "Walkers in wind and snow on Mount Oeta, photographed in February 2015. Their clothes are modern.",
+  "credit": "Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%9F%CE%99%CE%A4%CE%97_140.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus described Doris as a strip of land lying between Malis and Phocis. He wrote that in 480 BCE the Thessalians led the Persian army \"From Trachinian territory\" \"into the country of Doris\".",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 8.31 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> Walkers in wind and snow on Mount Oeta, photographed in February 2015. Their clothes are modern. <em>Photo Credit: Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%9F%CE%99%CE%A4%CE%97_140.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus described Doris as a strip of land lying between Malis and Phocis. He wrote that in 480 BCE the Thessalians led the Persian army \"From Trachinian territory\" \"into the country of Doris\".</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 8.31 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
+ },
+ "31": {
+  "title": "Down to Trachis",
+  "heading": "Day 31 · 17 December, 500 BCE",
+  "paragraphs": [
+   "Overnight the sky cleared, and I left the farmhouse and started down from the hills toward the sea. Partway down I saw the sea again for the first time since I walked through the plain of Krisa. Below me was the Malian Gulf, with a wide flat strip of land between the mountains and the water, and behind me was Mount Oeta, white with snow. The 18 km walk down took me all day.",
+   "At dusk I reached the town of Trachis, built on the flat land between the mountains and the sea. Trachis belonged to the Malians, the people who lived around this gulf. The people who took me in were relatives of last night's farmer. Their son, a herdsman named Dexippos, told me that high up on Mount Oeta was the place where the great hero Herakles died on a burning pyre and became a god. I asked him to take me up tomorrow, and he agreed."
+  ],
+  "pic": "w05-day-31-malian-gulf.jpg",
+  "caption": "The Malian Gulf on a calm winter day, photographed from near Stylida on its northern shore in January 2017.",
+  "credit": "Photo by Vasmich, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:20170102_112537234_iOS.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus wrote that Malis lay along a gulf, with flat land around it bordered inland by high mountains called the Trachinian Rocks. He wrote that the city of Trachis was built where the land between the mountains and the sea was widest, on a plain of about 5,500 acres. This is how he described the place in 480 BCE.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 7.198.1 to 2 and 7.199 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> The Malian Gulf on a calm winter day, photographed from near Stylida on its northern shore in January 2017. <em>Photo Credit: Photo by Vasmich, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:20170102_112537234_iOS.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that Malis lay along a gulf, with flat land around it bordered inland by high mountains called the Trachinian Rocks. He wrote that the city of Trachis was built where the land between the mountains and the sea was widest, on a plain of about 5,500 acres. This is how he described the place in 480 BCE.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 7.198.1 to 2 and 7.199 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
+ },
+ "32": {
+  "title": "Trachis and Mount Oeta",
+  "heading": "Day 32 · 18 December, 500 BCE",
+  "paragraphs": [
+   "Before dawn Dexippos and I left the donkey at the house and set out up Mount Oeta to see the place where the hero Herakles died on his funeral pyre and became a god. As we walked across the flat land toward the mountain, Dexippos pointed out the river Dyras. People here said the Dyras tried to help Herakles against the fire that burned him. Soon we climbed into the forest.",
+   "The snow became deeper as we walked higher. First, it came to my knees, and then my thighs. Around midday we could finally see the upper slope where the pyre was, but Dexippos stopped and said we had to turn back before nightfall caught up to us. I was bitterly disappointed to come so close and miss it. On the way down he told me there was nothing up there anyway besides ashes and little bronze figures of Herakles that people had left as offerings."
+  ],
+  "pic": "w05-day-32-herakles-bronze.jpg",
+  "caption": "A small Greek bronze figure of a naked Herakles, made in the last quarter of the 500s BCE. Its picture page doesn't say where it was found. Metropolitan Museum of Art, New York (28.77).",
+  "credit": "Photo by the Metropolitan Museum of Art, public domain (CC0), via <a href=\"https://commons.wikimedia.org/wiki/File:Bronze_Herakles_MET_gr28.77.R.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus wrote that the river Dyras, \"as the story goes, helped Herakles against the fire that was consuming him\". At the place called the Pyre on Mount Oeta, a regional cultural route website lists clay and metal offerings, spearheads, two bronze statuettes of a naked Herakles from the 600s or 500s BCE, 13 coins and three partial inscriptions, which it says indicate that festivals were held there in honour of Herakles.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 7.198.2 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.",
+   "Nature and Culture Route of Central Greece, the page on the Sanctuary of Heracles-Pyrrha, Mt Oeta, https://oedipusculturalroute.gr/en/points_of_interest/iero-irakleoys-pyra-oitis/."
+  ],
+  "notes": "<p><strong>Photo:</strong> A small Greek bronze figure of a naked Herakles, made in the last quarter of the 500s BCE. Its picture page doesn't say where it was found. Metropolitan Museum of Art, New York (28.77). <em>Photo Credit: Photo by the Metropolitan Museum of Art, public domain (CC0), via <a href=\"https://commons.wikimedia.org/wiki/File:Bronze_Herakles_MET_gr28.77.R.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that the river Dyras, \"as the story goes, helped Herakles against the fire that was consuming him\". At the place called the Pyre on Mount Oeta, a regional cultural route website lists clay and metal offerings, spearheads, two bronze statuettes of a naked Herakles from the 600s or 500s BCE, 13 coins and three partial inscriptions, which it says indicate that festivals were held there in honour of Herakles.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 7.198.2 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li><li>Nature and Culture Route of Central Greece, the page on the Sanctuary of Heracles-Pyrrha, Mt Oeta, https://oedipusculturalroute.gr/en/points_of_interest/iero-irakleoys-pyra-oitis/.</li></ul>"
+ },
+ "33": {
+  "title": "Trachis to Anthela",
+  "heading": "Day 33 · 19 December, 500 BCE",
+  "paragraphs": [
+   "Rain started this morning before I left Trachis. I said goodbye to Dexippos and his family and walked east for about 8 km along the foot of the mountain toward the village of Anthela. On the way I crossed a river called the Asopos, which poured out of a deep ravine. Interestingly, even though this river had the same name as the one near the town of Plataea, it was a different river.",
+   "In the afternoon I reached the village of Anthela and the sanctuary of Demeter Amphiktyonis. A family in the village took me in, and the father walked me over to see the seats of the Amphiktyones. This was the council that hired the Alcmaeonids of Athens to build Apollo's new temple at Delphi. He said the council met here every autumn. Today the sanctuary was empty in the rain, except for an old woman leaving an offering."
+  ],
+  "pic": "w05-day-33-demeter-akragas.jpg",
+  "caption": "A small clay figure of the goddess Demeter, seated and wearing a triple necklace, made about 520 to 500 BCE. It was found at Akragas, a Greek city in Sicily, far from Anthela. Archaeological Museum of Agrigento (S 281).",
+  "credit": "Photo by Zde, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Demeter,_clay,_Akragas,_520-500_BC,_AM_Agrigento,_120941.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus wrote that the Asopos ran through a ravine near Trachis, and that between the Phoinix River and Thermopylae lay a village called Anthela, with the Asopos flowing beside it. On the plain around Anthela stood the sanctuary of Demeter Amphiktyonis, with the seats of the Amphiktyones and the sanctuary of Amphiktyon. He also wrote that the Alkmeonids, an Athenian family, took a contract from the Amphiktyones to build the temple at Delphi. The Delphi site website says the council's first seat was this sanctuary of Demeter, and that it met twice a year, in spring at Delphi and in autumn at Thermopylae. It gives no months.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 5.62.2, 7.199 and 7.200 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.",
+   "Archaeological Site and Museum of Delphi, official website (Hellenic Ministry of Culture), the site history page, section \"The Amphictyony\", https://delphi.culture.gr/archaelogical-site/site-history/."
+  ],
+  "notes": "<p><strong>Photo:</strong> A small clay figure of the goddess Demeter, seated and wearing a triple necklace, made about 520 to 500 BCE. It was found at Akragas, a Greek city in Sicily, far from Anthela. Archaeological Museum of Agrigento (S 281). <em>Photo Credit: Photo by Zde, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Demeter,_clay,_Akragas,_520-500_BC,_AM_Agrigento,_120941.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that the Asopos ran through a ravine near Trachis, and that between the Phoinix River and Thermopylae lay a village called Anthela, with the Asopos flowing beside it. On the plain around Anthela stood the sanctuary of Demeter Amphiktyonis, with the seats of the Amphiktyones and the sanctuary of Amphiktyon. He also wrote that the Alkmeonids, an Athenian family, took a contract from the Amphiktyones to build the temple at Delphi. The Delphi site website says the council's first seat was this sanctuary of Demeter, and that it met twice a year, in spring at Delphi and in autumn at Thermopylae. It gives no months.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 5.62.2, 7.199 and 7.200 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li><li>Archaeological Site and Museum of Delphi, official website (Hellenic Ministry of Culture), the site history page, section \"The Amphictyony\", https://delphi.culture.gr/archaelogical-site/site-history/.</li></ul>"
+ },
+ "34": {
+  "title": "Anthela",
+  "heading": "Day 34 · 20 December, 500 BCE",
+  "paragraphs": [
+   "By morning the river Asopos had flooded. Near Anthela the road was only wide enough for one wagon between the mountain and the sea, so nobody could get through - including me.",
+   "Several other travellers were stranded in the village with me. Among them was Polyxenos, a horseman from Thessaly, the flat land to the north where men fought on horseback. When Polyxenos learned I was from Athens, he boasted about king Kineas. About ten years ago, when Athens was still ruled by tyrants, the Thessalian king Kineas rode south with a thousand horsemen to defend them. I couldn't let that pass, so I reminded him that the Spartans beat them and killed more than forty of their men. We argued for a while, and then we got happily drunk."
+  ],
+  "pic": "w05-day-34-asopos-ravine.jpg",
+  "caption": "The ravine of the river Asopos near Thermopylae, photographed in July 2013, when the river was low.",
+  "credit": "Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%A6%CE%91%CE%A1%CE%91%CE%93%CE%93%CE%99_%CE%91%CE%A3%CE%A9%CE%A0%CE%9F%CE%A5_041.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus wrote that at the Phoinix River, close to Anthela, the track was wide enough for only a single wagon, with a mountain inland and the sea on the other side. He wrote that the sons of Peisistratos asked Thessaly for help against the Spartans, and that the Thessalians sent their king, Cineas of Conium, with a thousand horsemen. When the Spartans invaded Attica, the Thessalian horse were routed and more than forty of them were killed. Herodotus gives no year; this was the fall of the tyranny at Athens, about 511 to 510 BCE.",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 5.63 to 64, 7.176.2 to 3 and 7.200 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> The ravine of the river Asopos near Thermopylae, photographed in July 2013, when the river was low. <em>Photo Credit: Photo by Capostolo, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:%CE%A6%CE%91%CE%A1%CE%91%CE%93%CE%93%CE%99_%CE%91%CE%A3%CE%A9%CE%A0%CE%9F%CE%A5_041.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that at the Phoinix River, close to Anthela, the track was wide enough for only a single wagon, with a mountain inland and the sea on the other side. He wrote that the sons of Peisistratos asked Thessaly for help against the Spartans, and that the Thessalians sent their king, Cineas of Conium, with a thousand horsemen. When the Spartans invaded Attica, the Thessalian horse were routed and more than forty of them were killed. Herodotus gives no year; this was the fall of the tyranny at Athens, about 511 to 510 BCE.</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 5.63 to 64, 7.176.2 to 3 and 7.200 (written in the later 400s BCE), in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
+ },
+ "35": {
+  "title": "Anthela to Alpenos",
+  "heading": "Day 35 · 21 December, 500 BCE",
+  "paragraphs": [
+   "Today is the shortest day of the year. By morning the flood had gone down, so I set off east from Anthela along the shore. Soon, I saw steam rising from the ground. These were the hot springs people here called the Pots. Right next to them stood an altar of Herakles and the ruins of an old wall that the Phocians had built long ago to keep the Thessalians out. I sat in the hot water, and for the first time in days, I was warm all the way through.",
+   "In the afternoon I reached the village of Alpenos, the first village of the Locrians on this side of the mountains. A fisherman took me in, and tonight, the longest night of the year, he took me out in his boat on the calm gulf. I was cold and soaked but happy to help him with the net. When we launched the boat, the sea was low on the beach, and when we came back the water had risen high up the shore. The fisherman said the tide in this gulf rose and fell like that every day. That definitely doesn't happen in Athens."
+  ],
+  "pic": "w05-day-35-hot-springs.jpg",
+  "caption": "A hot spring at Thermopylae, photographed in September 2022. The channels and the pool are modern.",
+  "credit": "Photo by Calistemon, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Hot_spring_at_Thermopylae,_September_2022_07.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.",
+  "evidence": "Herodotus wrote that there were hot springs along the road at Thermopylae which the local people called Chytroi, Greek for \"pots\", with an altar of Herakles beside them. The Phocians had built a wall across the pass out of fear of the Thessalians, and by 480 BCE \"This ancient wall had suffered all the ravages of time and now lay mostly in ruins\". He called Alpenos the village closest to the road, and the first Locrian city one reaches coming from Malian territory. He wrote that in the Malian Gulf \"the tide rises and falls every day\".",
+  "dated": "",
+  "sources": [
+   "Herodotus, <em>Histories</em> 7.176.3 to 5, 7.198.1 and 7.216 (written in the later 400s BCE), with the note at 7.176.3c, in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler."
+  ],
+  "notes": "<p><strong>Photo:</strong> A hot spring at Thermopylae, photographed in September 2022. The channels and the pool are modern. <em>Photo Credit: Photo by Calistemon, CC BY-SA 4.0, via <a href=\"https://commons.wikimedia.org/wiki/File:Hot_spring_at_Thermopylae,_September_2022_07.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</em></p><p><strong>Based on evidence:</strong> Herodotus wrote that there were hot springs along the road at Thermopylae which the local people called Chytroi, Greek for \"pots\", with an altar of Herakles beside them. The Phocians had built a wall across the pass out of fear of the Thessalians, and by 480 BCE \"This ancient wall had suffered all the ravages of time and now lay mostly in ruins\". He called Alpenos the village closest to the road, and the first Locrian city one reaches coming from Malian territory. He wrote that in the Malian Gulf \"the tide rises and falls every day\".</p><h2>Sources</h2><ul><li>Herodotus, <em>Histories</em> 7.176.3 to 5, 7.198.1 and 7.216 (written in the later 400s BCE), with the note at 7.176.3c, in <em>The Landmark Herodotus</em>, edited by Robert B. Strassler.</li></ul>"
  }
 };
