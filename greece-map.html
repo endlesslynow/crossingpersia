@@ -897,5 +897,11 @@
       console.error('The map could not load',e);
     }
   </script>
+<script>
+  if (window.top !== window) document.addEventListener("click", e => {
+    const a = e.target.closest("a.back-btn"); if (!a || e.button !== 0) return;
+    e.preventDefault(); parent.postMessage("close-map", "*");
+  });
+</script>
 </body>
 </html>
