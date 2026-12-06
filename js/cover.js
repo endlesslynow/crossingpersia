@@ -531,25 +531,24 @@
     frame.focus({ preventScroll: true });
     // the maps page is already loaded in the frame, so keep it and only change the address to maps.html,
     // rather than loading the whole map a second time. Other pages still go to the real page.
-    // the Greece map from the Maps card (greece-map.html) is kept the same way
-    if ((frame === mapFrame || frame.getAttribute("src") === "greece-map.html") && keepMapFrame()) { busy = false; return; }
+    if (frame === mapFrame && keepMapFrame()) { busy = false; return; }
     location.href = frame.src;
   }
 
   const coverTitle = document.title;
   function keepMapFrame() {
     // opened from a file, the browser will not change the address to another file, so add #map instead
-    try { history.pushState({ map: true }, "", frame.getAttribute("src")); }
-    catch (e) { history.pushState({ map: true }, "", frame === mapFrame ? "#map" : "#page"); }
+    try { history.pushState({ map: true }, "", frame.dataset.src); }
+    catch (e) { history.pushState({ map: true }, "", "#map"); }
     document.title = "Crossing Persia: Maps";
     // the Journal and About pages wait in frames on top of the map frame; move them out of the way
-    pageFrames.forEach(f => { if (f !== frame) f.style.display = "none"; });
+    pageFrames.forEach(f => { f.style.display = "none"; });
     return true;
   }
   // the round back button on the maps page, when it is shown here in the frame, sends this message
   // (maps.js); going back in history closes the cover over the map
   addEventListener("message", e => {
-    if (e.data === "close-map" && e.source === frame.contentWindow &&
+    if (e.data === "close-map" && e.source === mapFrame.contentWindow &&
         document.body.classList.contains("map-open")) history.back();
   });
 
@@ -586,9 +585,7 @@
     }
     Promise.all(back.map(a => a.finished)).then(() => {
       back.forEach(a => a.cancel());
-      // the disk always opens the journey map, so go back to its frame (a page frame waits at .01, drawn)
-      frame.style.opacity = frame === mapFrame ? "" : ".01";
-      frame = mapFrame;
+      frame.style.opacity = "";
       busy = false;
     });
   }
@@ -605,14 +602,13 @@
     if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openMap(); }
   });
   addEventListener("popstate", () => {
-    const kept = frame.getAttribute("src") || mapFrame.dataset.src;
-    const atMap = location.pathname.endsWith("/" + kept) || location.hash === "#map" || location.hash === "#page";
+    const atMap = location.pathname.endsWith("/" + mapFrame.dataset.src) || location.hash === "#map";
     if (document.body.classList.contains("map-open") && !atMap) {
       document.title = coverTitle;
       pageFrames.forEach(f => { f.style.display = ""; });
       closeMap();
     }
-    else if (atMap && !document.body.classList.contains("map-open")) location.replace(kept);   // the Forward button
+    else if (atMap && !document.body.classList.contains("map-open")) location.replace(mapFrame.dataset.src);   // the Forward button
   });
   // reloading at index.html#map: show the maps page itself
   if (location.hash === "#map") location.replace(mapFrame.dataset.src);
