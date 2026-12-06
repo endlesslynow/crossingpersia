@@ -356,7 +356,11 @@
       f.setAttribute("aria-hidden", "true");
       f.src = href;
       f.style.opacity = ".01";        // drawn already, under the dark sheet, so showing it costs nothing
-      frame.after(f);
+      // If a page is already open (a card was clicked before these frames finished loading), keep this
+      // waiting frame out of the way. Otherwise it would sit invisibly on top of the open page and catch
+      // every click and scroll. Going back to the cover shows it again (see the popstate handler).
+      if (document.body.classList.contains("map-open")) f.style.display = "none";
+      mapFrame.after(f);
       pageFrames.set(href, f);
     }
     return pageFrames.get(href);
@@ -545,6 +549,7 @@
     document.title = "Crossing Persia: Maps";
     // the Journal and About pages wait in frames on top of the map frame; move them out of the way
     pageFrames.forEach(f => { if (f !== frame) f.style.display = "none"; });
+    if (frame !== mapFrame) mapFrame.style.display = "none";   // and the journey map under the Greece map
     return true;
   }
   // the round back button on the maps page, when it is shown here in the frame, sends this message
@@ -620,6 +625,7 @@
     if (document.body.classList.contains("map-open") && !atMap) {
       document.title = coverTitle;
       pageFrames.forEach(f => { f.style.display = ""; });
+      mapFrame.style.display = "";
       closeMap();
     }
     else if (atMap && !document.body.classList.contains("map-open")) location.replace(kept);   // the Forward button
