@@ -254,6 +254,18 @@ h1 .swap-stack[data-cun] > .alt, .panel-label .swap-stack[data-cun] > .alt { fon
 
 .lineart-rosette { width: min(50%, 270px); aspect-ratio: 1; right: 9%; top: 11%; }
 
+/* the Maps card is cut across at the centre of the rosette (--cut, set by cover.js): Links above, Maps below */
+.photo-fog { --cut: 40%; --H: 100%; --half: calc(var(--gap) / 2); background: transparent; }
+.photo-fog .part { position: absolute; left: 0; right: 0; overflow: hidden; }
+/* each piece's copy of the picture is the size of the whole card, shifted up by the piece's own top */
+.photo-fog .part-pic { position: absolute; left: 0; right: 0; top: 0; height: var(--H); background: #1a2522; }
+.photo-fog .part-maps .part-pic { top: calc(-1 * (var(--cut) + var(--half))); }
+/* Links lights up lapis blue on hover, not gold like the other cards */
+.photo-fog .part-links .gold-wash { background: linear-gradient(170deg, #7fa6e0, #2f5fb0 55%, #1d3a78); }
+.photo-fog .part-links:hover .photo-label, .photo-fog .part-links:focus-visible .photo-label { color: #d6e4ff; }
+.photo-fog .part-links { top: 0; height: calc(var(--cut) - var(--half)); }
+.photo-fog .part-maps { top: calc(var(--cut) + var(--half)); bottom: 0; }
+
 /* the tablet's writing, in gold, over the cliff */
 .tablet-gold {
   position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden;

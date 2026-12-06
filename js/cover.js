@@ -361,7 +361,7 @@
     }
     return pageFrames.get(href);
   };
-  addEventListener("load", () => setTimeout(() => $$(".card-paper, .card-rust, .photo-fog").forEach(c => c.getAttribute("href") !== mapFrame.dataset.src && loadPage(c.getAttribute("href"))), 4200));
+  addEventListener("load", () => setTimeout(() => $$(".card-paper, .card-rust, .photo-fog .part").forEach(c => c.getAttribute("href") !== mapFrame.dataset.src && loadPage(c.getAttribute("href"))), 4200));
 
   const fig = $(".photo-darius"), notch = $(".notch");
 
@@ -462,7 +462,8 @@
     if (!reduce) {
       outAnims.push(card.animate([
         { scale: getComputedStyle(card).scale, filter: "brightness(1)" },
-        { scale: ".6", filter: "brightness(.45)" },
+        // Links pulls back further than the other cards, so it reads as a different kind of place
+        card.classList.contains("part-links") ? { scale: ".3", filter: "brightness(.3)" } : { scale: ".6", filter: "brightness(.45)" },
       ], { duration: 980, easing: "cubic-bezier(.3, 0, .2, 1)", fill: "forwards" }));   // the same timing as its flight
     }
     openCover(false, 0, PIECES.find(p => card.closest(p.sel)).sel);
@@ -596,7 +597,16 @@
   disk.addEventListener("click", openMap);
   // a plain click on these cards opens the cover onto their page; a click with Ctrl, Shift or the middle button
   // still opens a new tab as usual
-  $$(".card-paper, .card-rust, .photo-fog").forEach(card => card.addEventListener("click", e => {
+  // the Maps card is cut across at the centre point of its rosette: Links above the cut, Maps below
+  const fog = $(".photo-fog"), rosette = $(".photo-fog .lineart-rosette");
+  const setCut = () => {
+    fog.style.setProperty("--H", fog.clientHeight + "px");      // each piece's copy of the picture is the whole card
+    const cs = getComputedStyle(rosette);
+    fog.style.setProperty("--cut", (parseFloat(cs.top) + parseFloat(cs.height) / 2) + "px");
+  };
+  setCut();
+  new ResizeObserver(setCut).observe(fog);
+  $$(".card-paper, .card-rust, .photo-fog .part").forEach(card => card.addEventListener("click", e => {
     if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     openFromCard(card);
