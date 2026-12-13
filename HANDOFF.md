@@ -16,3 +16,8 @@
 - Checked in Edge with a test script: early click, normal click, back to the cover, opening the journey map from the round tablet, and opening the Greece map again all leave the right page on top. Nobody has tried it yet on a phone or in Firefox or Safari.
 - The two layout problems on maps.html from the earlier note (the title running into the Journal button, the empty red space) are still not fixed.
 - Ready to upload: js/cover.js (and this HANDOFF.md).
+
+## 13 December 2026: map circles show days
+- The numbered circles on the Greece route map now show the day Arion arrived at each place (Athens 1, Eleusis 1, Oinoe 3, Hysiai 5, Plataea 6, Thebes 8 and so on) instead of counting the places 1, 2, 3. Changed one line in js/maps.js, where the circles are made.
+- Checked that the script still loads without errors. Nobody has looked at the map in a browser since the change.
+- Ready to upload: js/maps.js (and this HANDOFF.md).
