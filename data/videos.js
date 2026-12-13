@@ -7,4 +7,5 @@ var WEEK_VIDEOS = {
   2: "https://youtu.be/Iwm_Kju3Ris",
   3: "https://youtu.be/3shvk2dplfg",
   4: "https://youtu.be/52oMG8M2LN0",
+  5: "https://youtu.be/IX-zB5uUFjg",
 };
