@@ -184,7 +184,7 @@
     {name:'Polyxenos\'s house, Pharsalos', greek:'', week:6, lat:39.248777, lng:22.366085, url:'',
      label:'27–28 Dec · days 41–42 · with Polyxenos\'s family', where:'A rich family\'s house on the plain south of Pharsalos. The place is a guess; the diary does not name it',
      days:[['Day 41 · 27 Dec','Down onto the plain of Thessaly with Polyxenos to his family\'s big house south of Pharsalos. An evening with the rich family, their horses and their own story about Halos.'],
-           ['Day 42 · 28 Dec','Stayed. An evening with the families who work the land of the house, and their version of the Halos story.']]}
+           ['Day 42 · 28 Dec','Stayed. Polyxenos showed him the farms, and he ate supper with the families of the penestai who work the land. He decided to go to Halos and see the truth for himself.']]}
   ];
   // Places passed on the road, with the overnight stop they come after.
   const waypoints = [
@@ -417,7 +417,7 @@
   // ---------- Every place named in the diary (data in mentioned_places_layer.js), always shown ----------
   // The list is the vault note Route and Calendar/Places on the Map.md. A place within about 300 metres of one of
   // Arion's stops or passing places shares that marker and is not drawn again.
-  const MP_KIND = {town:'Town',sanctuary:'Sanctuary',citadel:'Citadel',mountain:'Mountain',river:'River',lake:'Lake',spring:'Spring',plain:'Plain',island:'Island',region:'Region',gulf:'Gulf',wall:'Wall'};
+  const MP_KIND = {town:'Town',sanctuary:'Sanctuary',citadel:'Citadel',mountain:'Mountain',river:'River',lake:'Lake',spring:'Spring',plain:'Plain',island:'Island',region:'Region',gulf:'Gulf',wall:'Wall',tomb:'Tomb'};
   const MP_MAXDAY = dayNow;
   const MP_FEATS = (()=>{
     const MP = window.MENTIONED_PLACES; if(!MP) return [];
@@ -434,10 +434,10 @@
     const byName=Object.fromEntries(MP_FEATS.map(f=>[f.properties.name,f.properties]));
     map.addSource('mp',{type:'geojson',data:{type:'FeatureCollection',features:MP_FEATS}});
     const k=v=>['==',['get','kind'],v], inK=list=>['in',['get','kind'],['literal',list]];
-    // a dot for towns, sanctuaries, springs and walls; mountains get a triangle in their name; rivers, lakes, gulfs, plains, islands and regions only a name
-    map.addLayer({id:'mp-dots',type:'circle',source:'mp',filter:inK(['town','sanctuary','citadel','spring','wall']),
+    // a dot for towns, sanctuaries, springs, walls and tombs; mountains get a triangle in their name; rivers, lakes, gulfs, plains, islands and regions only a name
+    map.addLayer({id:'mp-dots',type:'circle',source:'mp',filter:inK(['town','sanctuary','citadel','spring','wall','tomb']),
       paint:{'circle-radius':4,'circle-color':'#1b2733','circle-stroke-color':'#e0a020','circle-stroke-width':2}});
-    const withDot=inK(['town','sanctuary','citadel','spring','wall']);
+    const withDot=inK(['town','sanctuary','citadel','spring','wall','tomb']);
     const text={'text-field':['case',k('mountain'),['concat','▲ ',['get','name']],['get','name']],
       'text-font':['case',inK(['town','sanctuary','citadel']),['literal',['Noto Sans Bold']],['literal',['Noto Sans Italic']]],
       'text-size':['interpolate',['linear'],['zoom'],5,['case',k('region'),12,10],10,['case',k('region'),17,14]],

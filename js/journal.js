@@ -59,6 +59,13 @@
     { pic: "w05-day-33-demeter-akragas.jpg", tint: "#806e4d", crop: [0.36, 0.20, 0.40, 0.60] },
     { pic: "w05-day-34-asopos-ravine.jpg", tint: "#82816b" },
     { pic: "w05-day-35-hot-springs.jpg", tint: "#737b76" },
+    { pic: "w06-day-36-thermopylae-road.jpg", tint: "#7b888c" },
+    { pic: "w06-day-37-spercheios-winter.jpg", tint: "#535a63" },
+    { pic: "w06-day-38-lamia-hill.jpg", tint: "#929493" },
+    { pic: "w06-day-39-othrys.jpg", tint: "#707b70" },
+    { pic: "w06-day-40-thessaly-plain.jpg", tint: "#595757" },
+    { pic: "w06-day-41-pharsalos-tholos.jpg", tint: "#686d70" },
+    { pic: "w06-day-42-pharsalos-relief.jpg", tint: "#977957" },
   ];
 
   /* Each arrangement fills two square halves. Slot letters match the shapes in journal.css.
